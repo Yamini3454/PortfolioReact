@@ -38,6 +38,29 @@ export const Projects = () => {
                             </div>
                         </div>
                         <div className='p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover-shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition'>
+                            <h3 className='text-xl font-bold mb-2'>Simple Coffee Shop Page</h3>
+                            <p className='text-gray-400 mb-4'>A simple coffee shop menu page using html, css and javascript 
+                            </p>
+                            <div className='flex flex-wrap gap-2 mb-4'>
+                                {["Html", "CSS", "Bootstrap", "Javascript"].map((tech, key)=>{
+                                    <span
+                                        key={key}
+                                        className='bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20
+                                            hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
+                                        '>
+                                            {tech}
+                                    </span>
+                                })}
+                            </div>
+                            <div className='flex justify-between items-center'>
+                                <a 
+                                    href='https://yamini3454.github.io/coffeeShopTask/'
+                                    className='text-blue-400 hover:text-blue-300 transition-colors my-4'>
+                                        View Project → 
+                                </a>
+                            </div>
+                        </div>
+                        <div className='p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover-shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition'>
                             <h3 className='text-xl font-bold mb-2'>Memory Power Game</h3>
                             <p className='text-gray-400 mb-4'>A fun and interactive browser-based game built using HTML, CSS, and JavaScript, designed to boost memory and concentration.
                                 The game features multiple themed levels, sound effects, and a responsive design that works seamlessly across all devices. 
@@ -130,7 +153,7 @@ export const Projects = () => {
                                     className='text-blue-400 hover:text-blue-300 transition-colors my-4'>
                                         View Project → 
                                 </a>
-                            </div>
+                            </div>     
                         </div>
                     </div>
                 </div>
